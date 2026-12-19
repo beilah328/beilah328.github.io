@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography | Bei la Hu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Bei la Hu</a>
+    <nav class="nav">
+      <a href="index.html#work">architecture</a>
+      <a href="photography.html">photography</a>
+      <a href="art.html">art</a>
+      <a href="about.html">about</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="p-hero" style="padding-top:7rem;padding-bottom:clamp(1.5rem,5vh,3.5rem)">
+      <div class="top reveal">
+        <p class="small">Photographs, in the order they were taken. Scroll to move through them, or click any frame to see it larger.</p>
+        <span class="small" id="photoCount"></span>
+      </div>
+      <h1 class="display">photography</h1>
+    </section>
+
+    <!-- Pinned gallery: scrolling down moves it sideways -->
+    <section class="hscroll" id="hs" aria-label="Photographs">
+      <div class="hs-sticky">
+        <div class="hs-bg" aria-hidden="true">photography</div>
+        <div class="hs-track"></div>
+        <div class="hs-ui">
+          <span id="hsCur">01</span>
+          <span class="hs-bar" id="hsBar"><i></i></span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sheet-head reveal">
+        <h2 class="display">all frames</h2>
+        <span class="small">click to open</span>
+      </div>
+      <div class="contact" id="sheet"></div>
+    </section>
+
+    <a class="next" href="art.html">
+      <span>next</span>
+      <strong>Art</strong>
+    </a>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Bei la Hu. All rights reserved.</span>
+    <span>you@example.com</span>
+  </footer>
+
+  <script src="gallery.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.22/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

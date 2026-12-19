@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art | Bei la Hu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Bei la Hu</a>
+    <nav class="nav">
+      <a href="index.html#work">architecture</a>
+      <a href="photography.html">photography</a>
+      <a href="art.html">art</a>
+      <a href="about.html">about</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="a-hero">
+      <p class="small reveal" style="margin-bottom:1rem"><span id="artCount"></span>. Click a painting to see it larger.</p>
+      <h1 class="display">art</h1>
+    </section>
+
+    <div id="pieces"></div>
+
+    <a class="next" href="index.html#work">
+      <span>back to</span>
+      <strong>Work</strong>
+    </a>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Bei la Hu. All rights reserved.</span>
+    <span>you@example.com</span>
+  </footer>
+
+  <script src="gallery.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.22/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,13 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bei la Hu | Portfolio</title>
+  <meta name="description" content="Architecture, photography and painting by Bei la Hu.">
+  <!-- Uncomment the next line to ask Google not to list your site: -->
+  <!-- <meta name="robots" content="noindex"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Portfolio</h1>
-    Bei La Hu, Portfolio
 
+  <header class="site-header">
+    <a href="index.html" class="logo">Bei La Hu</a>
+    <nav class="nav">
+      <a href="index.html#work">architecture</a>
+      <a href="photography.html">photography</a>
+      <a href="art.html">art</a>
+      <a href="about.html">about</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="display split">
+        <span class="line">Bei La</span>
+        <span class="line">Hu</span>
+        <!-- Title image, tucked behind the name. Change the file name to use another photo. -->
+        <span class="hero-img" aria-hidden="true"><img src="images/gallery/DSCF1232%20(1).jpg" alt=""></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="small">Architecture, photography and painting.</p>
+        <span class="small scroll-cue">scroll</span>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="section-head reveal">
+        <span class="small">selected work</span>
+        <span class="small" id="count"></span>
+      </div>
+
+      <div class="tabs reveal" style="--d:.08s" role="tablist" aria-label="Portfolio categories">
+        <button type="button" role="tab" data-tab="architecture" aria-selected="true">Architecture</button>
+        <button type="button" role="tab" data-tab="photography" aria-selected="false">Photography</button>
+        <button type="button" role="tab" data-tab="art" aria-selected="false">Art</button>
+      </div>
+
+      <div class="panels">
+
+        <!-- ARCHITECTURE -->
+        <div class="panel" data-panel="architecture">
+          <div class="project-grid">
+            <!-- copy this card for each new project -->
+            <a class="card reveal" href="projects/project-01.html">
+              <div class="thumb curtain">
+                <span>project image</span>
+                <img src="images/project-01/cover.jpg" alt="Project One, cover image" onerror="this.remove()">
+              </div>
+              <div class="meta">
+                <h3>Project One</h3>
+                <span class="small">Residential, 2026</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- PHOTOGRAPHY -->
+        <div class="panel" data-panel="photography" hidden>
+          <a class="strip" id="photoStrip" href="photography.html" aria-label="Open photography"></a>
+          <a class="go reveal" href="photography.html"><span>enter photography</span><i></i></a>
+        </div>
+
+        <!-- ART -->
+        <div class="panel" data-panel="art" hidden>
+          <a class="art-strip" id="artStrip" href="art.html" aria-label="Open art"></a>
+          <a class="go reveal" href="art.html"><span>enter art</span><i></i></a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Bei La Hu. All rights reserved.</span>
+    <span>you@example.com</span>
+  </footer>
+
+  <script src="gallery.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.22/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
